@@ -1,0 +1,16 @@
+{
+  "name": "coflow",
+  "version": "1.0.0",
+  "description": "CO:FLOW - Project Management with N8N Integration",
+  "main": "backend/backend_server.js",
+  "scripts": {
+    "start": "node backend/backend_server.js",
+    "dev": "node backend/backend_server.js"
+  },
+  "keywords": ["project", "management", "n8n"],
+  "author": "",
+  "license": "ISC",
+  "engines": {
+    "node": "18.x"
+  }
+}
